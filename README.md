@@ -2,6 +2,8 @@
 
 Public Don't Starve Together mod that lets Silk and Spider Glands be used as burnable fuel.
 
+![Spider Fuel](workshop_preview.png)
+
 ## Status
 
 - Steam Workshop visibility: Public
